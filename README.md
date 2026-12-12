@@ -14,6 +14,14 @@ local unitaries for every pure state of Schmidt rank seven on an arbitrary
 qubit bipartition. The proof combines an analytic reduction and exact
 integer interval comparisons.
 
+## Reader’s supplement · 12 December 2026
+
+[Dimension-independent estimates for nonlocal stabilizer entropy at Schmidt rank seven](supplement/rank7_supplement.pdf) gives the seven-page main argument followed by the derivations and the link to the archived interval proof. Section 3 explains why the register sizes cancel. Section 4 accounts for the two losses and the crossing correction.
+
+[LaTeX source](supplement/rank7_supplement.tex) · [Additional exact checks](supplement/README.md) · [Lean declaration guide](supplement/lean_map.md) · [Original paper v3.1](https://doi.org/10.5281/zenodo.24432657) · [Full Lean archive](https://doi.org/10.5281/zenodo.24421820)
+
+This supplement leaves the v3.1 paper and its reproduction bundle unchanged. Codex agents prepared the exposition and the additional checks under Xiao’s direction. Independent expert review remains open.
+
 ## Author contributions and responsibility
 
 Heming Xiao initiated and directed this independent research project. He chose Schmidt rank seven as the research target, set the verification objectives, coordinated separate AI-agent reviews, and oversaw the preparation of the public reproducibility materials. He also requested a fresh build from the public sources to test whether a reader could reproduce the Lean results by following the published instructions.
